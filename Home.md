@@ -12,3 +12,5 @@
 To jump to the declaration of a local variable in a C program, position the cursor on the name of the variable and use the gd command in the normal mode.<br>
 To jump to the declaration of a global variable in a C program, position the cursor on the name of the variable and use the gD command in the normal mode.
 
+# Event driven Vim Script
+#### [autocmd](http://vimdoc.sourceforge.net/htmldoc/autocmd.html#CursorMoved)
