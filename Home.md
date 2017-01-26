@@ -17,3 +17,5 @@ To jump to the declaration of a global variable in a C program, position the cur
 ```
 autocmd CursorMoved *.vim :echo 'Moving...' .$USER . "! Moving !"
 ```
+
+# [为 Vim 编辑器开发定制插件](http://www.ibm.com/developerworks/cn/aix/library/au-vimplugin/index.html)
