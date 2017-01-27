@@ -24,3 +24,4 @@ autocmd CursorMoved *.vim :echo 'Moving...' .$USER . "! Moving !"
 
 # [使用脚本编写 Vim 编辑器](http://www.ibm.com/developerworks/cn/linux/l-vim-script-5/index.html)
 
+# [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
