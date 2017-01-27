@@ -1,5 +1,6 @@
 # VIM Links
 #### [Use Vim like an IDE](http://vim.wikia.com/wiki/Use_Vim_like_an_IDE#Debugging)
+#### [Use Vim as an IDE Chinese Ver](https://github.com/yangyangwithgnu/use_vim_as_ide)
 #### [Top 10 things Vi user need to know about Vim](http://www.oualline.com/vim/10/top_10.html)
 #### [Vi Vim Tips and Tricks](http://www.thegeekstuff.com/tag/vi-vim-tips-and-tricks/)
 #### [使用Vim做ASCII图 (DrawIt)] (http://www.opstool.com/article/178)
